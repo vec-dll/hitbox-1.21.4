@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "hitboxmod",
+  "version": "${version}",
+  "name": "ChunkReloadFix Fabric",
+  "description": "Additional client-side functionality.",
+  "authors": ["Avn"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.avn.ChunkReloadFixfabric"
+    ],
+    "client": [
+      "com.avn.ChunkReloadFixfabricKeyHandler"
+    ]
+  },
+  "mixins": [
+    "chunkreloadfix-fabric.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.4",
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*"
+  }
+}
